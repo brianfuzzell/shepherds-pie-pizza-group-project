@@ -7,11 +7,11 @@ This project was developed using React.js, JSX, React Bootstrap for styling, and
 
 **<em>Full project instructions and details below.</em>**
 
+## Project Description
+
 Giuseppe Shepherd learned how to make the perfect pizza as a child from his nonna. Since then it's been his dream to open his own restaurant, but he needs help creating the order management system for his new business.
 
 > NOTE: This project is a good example of a _fairly ambitious_ capstone project that _more than fulfills_ the basic requirements for graduation. As you start planning your capstone project, keep this in mind when thinking about the size and scope of the application you are planning to build.
-
-## Project Description
 
 Only employees will use this system, so think of them as the only users regardless of what role they are taking while interacting with it.
 
