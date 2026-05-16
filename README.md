@@ -1,5 +1,12 @@
 # :pizza: Shepherd's Pies
 
+## Introduction
+This is a React.js group project I worked on during the Cohort 80 bootcamp at [Nashville Software School](https://nashvillesoftwareschool.com/). My project teammates were [Eric Martinez](https://github.com/EricMartinez007) and [Kris Cagle](https://github.com/KrisCagle). I specifically worked on the components needed on the /order page: Order component, Dine In or Delivery component, and Pizza Form component. Kris and I styled the app in React Bootstrap, plus I led the team scrum to list and break down tasks into small sizes.
+
+This project was developed using React.js, JSX, React Bootstrap for styling, and a JSON server database. Repo cloned from the [original group project here](https://github.com/NSS-Day-Cohort-C80/Shepherds-Pie-client-uilfxy).
+
+**<em>Full project instructions and details below.</em>**
+
 Giuseppe Shepherd learned how to make the perfect pizza as a child from his nonna. Since then it's been his dream to open his own restaurant, but he needs help creating the order management system for his new business.
 
 > NOTE: This project is a good example of a _fairly ambitious_ capstone project that _more than fulfills_ the basic requirements for graduation. As you start planning your capstone project, keep this in mind when thinking about the size and scope of the application you are planning to build.
